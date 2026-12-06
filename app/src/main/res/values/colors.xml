@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="orange_primary">#FF9429</color>
+    <color name="orange_dark">#E67E17</color>
+    <color name="orange_field_bg">#FFF9F2</color>
+    <color name="orange_border">#F5CBA7</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_dark">#222222</color>
+    <color name="text_hint">#A89F96</color>
+</resources>
